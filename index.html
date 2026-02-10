@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Main Maafi Mangna Chahta Hun</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    overflow-x:hidden;
+}
+.page{
+    min-height:100vh;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:30px;
+    text-align:center;
+}
+.active{display:flex;}
+h1,h2{margin-bottom:20px;}
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#ff7eb3;
+    color:black;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:20px;
+}
+.arrow{font-size:30px; animation:bounce 1s infinite;}
+@keyframes bounce{50%{transform:translateY(10px);}}
+
+.cards{
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+}
+.card{
+    min-width:220px;
+    background:rgba(255,255,255,0.15);
+    padding:20px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+/* Banner */
+.banner{
+    width:100%;
+    max-width:600px;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+}
+.banner img{
+    width:100%;
+}
+.banner-text{
+    padding:15px;
+    background:rgba(0,0,0,0.6);
+    font-size:16px;
+}
+
+/* Lyrics */
+.lyrics{
+    margin-top:20px;
+    font-style:italic;
+    min-height:60px;
+}
+
+/* YouTube hidden */
+#player{
+    position:fixed;
+    bottom:5px;
+    left:5px;
+    width:1px;
+    height:1px;
+    opacity:0.01;
+}
+
+/* Paragraph */
+.long-text{
+    max-width:800px;
+    font-size:15px;
+    line-height:1.8;
+    text-align:justify;
+}
+
+/* Shayari */
+.shayari{
+    font-size:18px;
+    font-style:italic;
+}
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active">
+    <h1>MAIN MAAFI MANGNA CHAHTA HUN<br>PLZ JAANA 🥺</h1>
+    <div class="arrow">⬇️</div>
+    <button onclick="nextPage()">Continue</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+    <h2>Thoda sa dil se padh lena…</h2>
+    <div class="cards">
+        <div class="card">Main shayad sahi words use nahi kar paaya, par meri feelings hamesha sach rahi hain.</div>
+        <div class="card">Tumhari kami har din mehsoos hoti hai, khaaskar jab tum chup ho jaati ho.</div>
+        <div class="card">Main sirf apni baat nahi, apna dil rakh raha hoon tumhare saamne.</div>
+    </div>
+    <button onclick="nextPage()">Continue</button>
+</div>
+
+<!-- PAGE 3 SONG -->
+<div class="page">
+    <div class="banner">
+        <img src="data:image/jpeg;base64,{{IMAGE_DATA}}">
+        <div class="banner-text">
+            NORR PLZZ MUJHE MAAF KAR DO<br>
+            MAIN AAP KA PYAARA BACCHA HUN NA 🤍
+        </div>
+    </div>
+
+    <div class="lyrics" id="lyrics"></div>
+
+    <button onclick="playSong()">Start</button>
+    <button onclick="stopSong()">Stop</button>
+
+    <button onclick="nextPage()">Continue</button>
+</div>
+
+<!-- PAGE 4 PARAGRAPH -->
+<div class="page">
+    <div class="long-text">
+        Yah sirf tumhare liye meri jaan 🫠
+Noor, kabhi-kabhi insaan sahi hote hue bhi galat lagne lagta hai, aur kabhi-kabhi bina galti ke bhi use jhukna padta hai — sirf isliye kyunki saamne wala dil se apna hota hai. Main bhi shayad wahi hoon. Main maanta hoon ke har baat logic se nahi chalti, kuch baatein sirf ehsaason se chalti hain. Tumhari khamoshi, tumhara reply na aana, ya bas wo chhoti-chhoti cheezein jo pehle routine ka hissa thi — jab achanak ruk jaati hain, to dil unhe wajah ke bina bhi mehsoos kar leta hai. Tum shayad ye na samajh paayi ho ke tumhari ek tasveer mere liye sirf photo nahi hoti, wo mere din ka sukoon hoti hai, meri raat ka chain hoti hai.
+Main ye nahi keh raha ke tum galat ho, aur na hi main ye kehna chahta hoon ke main bilkul sahi hoon. Sach to ye hai ke hum dono alag-alag tareeke se mehsoos karte hain. Tum shayad practical ho, aur main shayad thoda zyada emotional. Tumhare liye kuch cheezein simple hoti hain, mere liye wahi cheezein dil se judi hoti hain. Jab tum ek hafte tak chup rahi, ya jab tumne wo cheez nahi di jo tum jaanti thi ke mere liye important hai, to mujhe dard is baat ka nahi hua ke mujhe wo nahi mila — mujhe dard is baat ka hua ke shayad tumhe andaza nahi raha ke wo mere liye kya maayne rakhta tha.
+Main tumse expectations isliye nahi rakhta kyunki mujhe kuch chahiye hota hai, balki isliye rakhta hoon kyunki tum meri ho. Jab hum kisi ko apna maan lete hain, to hum unse bina bole bhi umeedein baandh lete hain. Shayad meri sabse badi kamzori ye hai ke main tumse zyada mehsoos karta hoon, zyada sochta hoon, aur kabhi-kabhi zyada hi chahne lagta hoon. Lekin yaqeen maano Noor, ye chahna kisi dabav se nahi aata, ye bas dil se nikalta hai.
+Main jaanta hoon ke tumhari apni duniya hai, tumhari apni thakaan hai, tumhari apni pareshaniyan hain. Main ye bhi samajhta hoon ke har waqt sab kuch dena mumkin nahi hota. Par jab tum bilkul chup ho jaati ho, to mujhe apni hi awaaz sunai dene lagti hai, aur us awaaz me sirf tumhara naam hota hai. Main us khamoshi se ladta nahi hoon, bas usse poochta hoon ke kya main abhi bhi tumhara hoon?
+Ye likhna mere liye aasaan nahi hai, kyunki main shabdon me apni kamzori dikha raha hoon. Par shayad pyaar ka sabse sachcha roop wahi hota hai jahan insaan apna ego side me rakh kar sirf dil rakh deta hai. Main tumse koi wada nahi maang raha, na koi proof, na koi justification. Main bas itna chahta hoon ke jab tum mujhe dekho, to ye samjho ke saamne koi zid karne wala nahi, balki wo insaan khada hai jo tumhare bina bhi tumhara hi hai.
+Tumhari ek muskaan mere liye kaafi hoti hai, aur tumhari narazgi mere liye sabse bhaari cheez ban jaati hai. Main chahta hoon ke hum baat karein, chahe dheere-dheere hi sahi. Main chahta hoon ke tum mujhe samjho, jaise main tumhe samajhne ki koshish karta hoon. Galtiyaan shayad hum dono se hoti rahengi, par agar beech me pyaar zinda rahe, to har baat sambhal jaati hai.
+Noor, main yahan koi faisla sunane nahi aaya hoon, main yahan sirf apna dil rakhne aaya hoon. Agar tum is dil ko thoda sa bhi samajh paayi, to mere liye wahi kaafi hoga. Tumhari taraf se ek chhota sa ishara, ek chhoti si warmth, mujhe phir se wahi bana degi jo main tumhare saath hota hoon — halka, khush, aur tumhara.
+Main bas itna chahta hoon ke hum ek-dusre ko haar-jeet ki tarah na dekhein, balki saath chalne ki tarah dekhein. Kyunki agar tum saath ho, to har intezaar aasaan lagta hai, har din apna lagta hai, aur har khamoshi bhi kuch keh jaati hai.
+    </div>
+    <button onclick="nextPage()">Continue</button>
+</div>
+
+<!-- PAGE 5 SHAYARI -->
+<div class="page">
+    <div class="shayari">
+        Tum naraz ho to meri saanse bhi bojhil lagti hain,<br>
+        Tum muskura do to zindagi asaan lagti hai.<br><br>
+        Galti lafzon ki ho sakti hai, niyat ki nahi Noor,<br>
+        Kyunki tum ho to hi meri har subah shaam lagti hai.
+    </div>
+    <h2>I love you Noor ❤️</h2>
+</div>
+
+<!-- YouTube -->
+<div id="player"></div>
+
+<script>
+let pages=document.querySelectorAll('.page');
+let index=0;
+function nextPage(){
+    pages[index].classList.remove('active');
+    index++;
+    pages[index].classList.add('active');
+}
+
+/* Lyrics flow */
+let lyricsLines=[
+"Tujhe main chaahun, par keh na sakun…",
+"Itna chaahun ke saans bhi ruk jaaye…",
+"Jab tak main jiyun, tera intezaar rahe…",
+"Har pal bas tera khayal rahe…"
+];
+let lIndex=0;
+setInterval(()=>{
+    if(document.getElementById("lyrics")){
+        document.getElementById("lyrics").innerText=lyricsLines[lIndex%lyricsLines.length];
+        lIndex++;
+    }
+},3000);
+
+/* YouTube API */
+let player;
+function onYouTubeIframeAPIReady(){
+    player=new YT.Player('player',{
+        videoId:'rjVOoCdsZsg',
+        playerVars:{start:44,end:82}
+    });
+}
+function playSong(){player.playVideo();}
+function stopSong(){player.stopVideo();}
+
+let tag=document.createElement('script');
+tag.src="https://www.youtube.com/iframe_api";
+document.body.appendChild(tag);
+</script>
+
+</body>
+  </html>
